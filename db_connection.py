@@ -6,7 +6,7 @@ def get_connection():
         return mysql.connector.connect(
             host="localhost",
             user="root",
-            password="YOUR_MYSQL_PASSWORD",  # Change this
+            password="Vicky@29",
             database="banking_db"
         )
     except Error as exc:
